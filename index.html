@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Network Analysis - Presentation Landing</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-section">
+        <h1>SOCIAL DOMINANCE THEORY</h1>
+
+        <div class="info-section">
+            <p><strong>Name:</strong> Kumar Manglam</p>
+            <p><strong>Roll Number:</strong> 205124047</p>
+        </div>
+        
+        <div class="about-section">
+            <p><strong>ABOUT</strong></p>
+            <p>SDT posits that societies are organized into group-based social hierarchies, maintained by mechanisms like institutional discrimination and individual aggression. This presentation explores structural inequality using Social Network Analysis (SNA).</p>
+        </div>
+    </header>
+
+    <div class="button-container">
+        <a href="https://docs.google.com/presentation/d/1swdyvygD8M2E0zEUz97TQHQdxPwxFJDY/edit?slide=id.p5#slide=id.p5" target="_blank" class="button button-ppt">
+            View Presentation
+        </a>
+        <a href="https://colab.research.google.com/drive/1Pg4xqU-Hi4ewf_kps8IXtsjgfaYDSPWu?usp=sharing" target="_blank" class="button button-colab">
+            Demo Code 💻
+        </a>
+    </div>
+
+    <div class="graph-section">
+        <h2>RANDOM GRAPH GENERATOR</h2>
+        <p>Type the number of nodes, create a random graph, and see the dominant nodes on the basis of degree centrality.</p>
+        
+        <div class="controls">
+            <input type="number" id="nodeCount" placeholder="Number of Nodes (e.g., 10)" min="3" max="50" value="10">
+            <button class="create-button" onclick="generateGraph()">CREATE</button>
+        </div>
+
+        <canvas id="graphCanvas" width="760" height="400"></canvas>
+        <p id="centrality-info" style="font-size: 0.9em; margin-top: 15px;"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
